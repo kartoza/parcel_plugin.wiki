@@ -47,15 +47,15 @@ You can edit beacons that you added. All beacons that have been added by using t
 
 
 ## Managing Bearings and distance
-The process involves defining a survey plan
+* The process involves defining a survey plan
 
  ![Survey](https://s21.postimg.org/s7ns2vnkn/surveyp.png)
 
-Define a reference beacon
+* Define a reference beacon
 
 ![Reference beacon](https://s23.postimg.org/j8elqd5aj/image.png)
 
-Define bearings and distances link
+* Define bearings and distances link
 
 ![Define bearings](https://s4.postimg.org/fkm6mcs3h/link.png)
 
